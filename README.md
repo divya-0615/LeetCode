@@ -6,6 +6,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/divya-0615/LeetCode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
 ## Divide and Conquer
 |  |
@@ -24,16 +25,20 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
