@@ -45,6 +45,7 @@
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/divya-0615/LeetCode/tree/master/0050-powx-n) |
 ## Recursion
 |  |
@@ -59,4 +60,8 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/divya-0615/LeetCode/tree/master/0344-reverse-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
