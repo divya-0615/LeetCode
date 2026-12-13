@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/divya-0615/LeetCode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/divya-0615/LeetCode/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/divya-0615/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divya-0615/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -23,6 +24,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/divya-0615/LeetCode/tree/master/0011-container-with-most-water) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
 ## Hash Table
 |  |
@@ -56,6 +58,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/divya-0615/LeetCode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/divya-0615/LeetCode/tree/master/0027-remove-element) |
 | [0344-reverse-string](https://github.com/divya-0615/LeetCode/tree/master/0344-reverse-string) |
 ## String
