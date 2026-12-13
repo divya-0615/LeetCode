@@ -6,6 +6,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/divya-0615/LeetCode/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/divya-0615/LeetCode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/divya-0615/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
@@ -18,6 +19,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/divya-0615/LeetCode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/divya-0615/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Greedy
 |  |
 | ------- |
