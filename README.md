@@ -11,6 +11,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divya-0615/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
+| [0238-product-of-array-except-self](https://github.com/divya-0615/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
 ## Divide and Conquer
 |  |
@@ -74,4 +75,8 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/divya-0615/LeetCode/tree/master/0035-search-insert-position) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/divya-0615/LeetCode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
