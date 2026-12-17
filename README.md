@@ -9,6 +9,7 @@
 | [0035-search-insert-position](https://github.com/divya-0615/LeetCode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/divya-0615/LeetCode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/divya-0615/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/divya-0615/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/divya-0615/LeetCode/tree/master/0238-product-of-array-except-self) |
@@ -62,6 +63,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/divya-0615/LeetCode/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/divya-0615/LeetCode/tree/master/0027-remove-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/divya-0615/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/divya-0615/LeetCode/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -75,6 +77,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/divya-0615/LeetCode/tree/master/0035-search-insert-position) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/divya-0615/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 ## Prefix Sum
 |  |
 | ------- |
