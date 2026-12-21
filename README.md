@@ -13,6 +13,7 @@
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/divya-0615/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0540-single-element-in-a-sorted-array](https://github.com/divya-0615/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divya-0615/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Divide and Conquer
@@ -81,6 +82,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/divya-0615/LeetCode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/divya-0615/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0540-single-element-in-a-sorted-array](https://github.com/divya-0615/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divya-0615/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 ## Prefix Sum
 |  |
