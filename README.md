@@ -57,6 +57,7 @@
 | [0002-add-two-numbers](https://github.com/divya-0615/LeetCode/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/divya-0615/LeetCode/tree/master/0050-powx-n) |
+| [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -96,4 +97,12 @@
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divya-0615/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
