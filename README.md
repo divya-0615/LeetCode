@@ -59,6 +59,7 @@
 | [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/divya-0615/LeetCode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/divya-0615/LeetCode/tree/master/0412-fizz-buzz) |
 ## Recursion
 |  |
 | ------- |
@@ -75,6 +76,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/divya-0615/LeetCode/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/divya-0615/LeetCode/tree/master/0412-fizz-buzz) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -102,6 +104,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/divya-0615/LeetCode/tree/master/0412-fizz-buzz) |
 ## Number Theory
 |  |
 | ------- |
