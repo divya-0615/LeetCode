@@ -34,6 +34,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/divya-0615/LeetCode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/divya-0615/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/divya-0615/LeetCode/tree/master/0229-majority-element-ii) |
 ## Sorting
@@ -56,6 +57,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/divya-0615/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/divya-0615/LeetCode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/divya-0615/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/divya-0615/LeetCode/tree/master/0050-powx-n) |
 | [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
@@ -75,6 +77,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/divya-0615/LeetCode/tree/master/0013-roman-to-integer) |
 | [0058-length-of-last-word](https://github.com/divya-0615/LeetCode/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/divya-0615/LeetCode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/divya-0615/LeetCode/tree/master/0412-fizz-buzz) |
