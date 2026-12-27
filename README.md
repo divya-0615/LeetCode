@@ -60,6 +60,7 @@
 | [0013-roman-to-integer](https://github.com/divya-0615/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/divya-0615/LeetCode/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/divya-0615/LeetCode/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/divya-0615/LeetCode/tree/master/0069-sqrtx) |
 | [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/divya-0615/LeetCode/tree/master/0412-fizz-buzz) |
 ## Recursion
@@ -89,6 +90,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/divya-0615/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/divya-0615/LeetCode/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/divya-0615/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0540-single-element-in-a-sorted-array](https://github.com/divya-0615/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divya-0615/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -113,4 +115,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/divya-0615/LeetCode/tree/master/0258-add-digits) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/divya-0615/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
