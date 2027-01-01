@@ -16,6 +16,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/divya-0615/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0605-can-place-flowers](https://github.com/divya-0615/LeetCode/tree/master/0605-can-place-flowers) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divya-0615/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1470-shuffle-the-array](https://github.com/divya-0615/LeetCode/tree/master/1470-shuffle-the-array) |
 ## Divide and Conquer
 |  |
 | ------- |
